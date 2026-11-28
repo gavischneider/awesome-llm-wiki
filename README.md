@@ -853,6 +853,10 @@ graph platforms.*
   and Model Context Protocol (MCP) connector for AI assistants (ChatGPT, Claude, Claude Code, Codex). Compiles
   conversations into chaptered, interlinked Markdown pages paired with spaced-repetition quizzes, featuring a review
   inbox for proposed changesets, interactive 3D galaxy visualization, and rich rendering (LaTeX, Mermaid).
+- [Enhanciar](https://enhanciar.in/) ([MCP docs](https://github.com/enhanciar/enhanciar-mcp)) - A hosted team knowledge platform that compiles a
+  wiki from a team's Slack, Gmail, Google Drive, Notion, Jira, Linear and GitHub, with every page linked back to the
+  sources its facts came from. Code wiki pages are rewritten when pull requests merge, and a remote MCP server lets
+  Claude and Cursor search the wiki and read pages. Paid, bring your own AI key.
 - [Knemora](https://knemora.space/) ([GitHub](https://github.com/federicolaterra/knemora)) - An open-source, local-first
   personal knowledge base and Second Brain engine implementing Karpathy's LLM Wiki pattern on Apple Silicon. Ingests
   multi-format documents (PDF, DOCX, spreadsheets, markdown) into immutable source stores, compiling them into a
