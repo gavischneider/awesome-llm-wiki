@@ -354,6 +354,11 @@ Inspired by a paradigm shift in software development engineering, this architect
   architectural guide examining the transition from personal LLM wikis to scheduled, multi-agent company brains.
   Details access governance via scoped directory permissions, read-only external mounts (Google Drive, Notion),
   background cron maintenance loops, and agent-generated adaptive HTML interfaces using Cabinet.
+- [How to Build a Knowledge Factory for AI Agents (Harrison Chase on LangChain Blog)](https://www.langchain.com/blog/knowledge-factory) - An
+  architectural blueprint detailing how to build and maintain compounding enterprise knowledge for AI agents. Separates
+  ephemeral task context from durable organizational knowledge (procedural skills, semantic company wikis, and data
+  access schemas), outlining a division of labor where task agents flag missing information during execution and
+  background curator agents continuously synthesize updates from raw sources, execution traces, and human review.
 - [Karpathy's LLM Wiki v2: What to Keep](https://theaioperator.io/p/karpathys-llm-wiki-v2-what-to-keep) - A critical architectural teardown outlining the evolution of the LLM Wiki design pattern. Details the necessary shift from manual workflows to parallel background agent pipelines, explains how to replace heavy index rewrites with vector mapping arrays, and demonstrates how to implement a targeted JSON pre-routing layer to keep API context costs minimal as local vaults grow past thousands of nodes.
 - [Karpathy's LLM Wiki: How It Works, and What a Team Needs to Add (Harbor)](https://gethrbr.com/blog/karpathy-llm-wiki) - An
   architectural essay analyzing the three layers and operations of Karpathy's LLM Wiki pattern, examining empirical
