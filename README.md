@@ -494,6 +494,11 @@ Inspired by a paradigm shift in software development engineering, this architect
   comprehensive setup guide and technical walkthrough for the cross-platform Nash Su LLM Wiki desktop application.
   Details its two-step chain-of-thought ingestion pipeline (analysis pass and file generation), Obsidian-compatible
   vault layout, Louvain community knowledge graph, optional LanceDB vector hybrid retrieval, and local HTTP API.
+- [OpenWiki: Persistent Context for Your Codebase and Documents (Sudhakar Punniyakotti on DEV Community)](https://dev.to/sudhakar_punniyakotti/openwiki-persistent-context-for-your-codebase-and-documents-1n43) - A
+  hands-on setup guide and operational walkthrough for OpenWiki 0.9.0. Explores codebase wiki generation with Open
+  Knowledge Format (OKF v0.2) structures, Grounded Claims linking facts to source code lines, and daily GitHub Actions
+  maintenance PRs. Also details personal document mode using Notion, Gmail, Slack, and MCP connectors, alongside agent
+  steering patterns, multi-repo workspaces, and scaling trade-offs.
 - [Readers Asked for My LLM Wiki Skill. Here's a Template You Can Make Your Own (Mark Chen on Medium)](https://medium.com/@markchen69/readers-asked-for-my-llm-wiki-skill-heres-a-template-you-can-make-your-own-8b685cdfd77e) - A
   practical tutorial and customizable template for building an LLM Wiki using Claude Code. Outlines a
   beginner-friendly three-layer architecture (immutable sources in `raw/`, model-maintained markdown in `wiki/`, and
