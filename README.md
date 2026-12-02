@@ -310,6 +310,10 @@ Inspired by a paradigm shift in software development engineering, this architect
 
 *Articles exploring scaling limits, context-window optimizations, concurrency, access governance, and enterprise architectures.*
 
+- [A New Shape for Work (Notion)](https://www.notion.com/a-new-shape-for-work) - A field guide for building a shared
+  enterprise context system and reusable AI agent workflows ("factories"). Explores moving past ephemeral chat threads
+  and isolated local skills by combining structured object storage, core entity ontologies, cross-tool syncs, granular
+  permissions, validation gates, and automated background maintenance to cure context rot across team knowledge bases.
 - [Company Brain (YC RFS 2026): Four Builders, One Architecture (Alex Lockey)](https://www.alexlockey.com/writing/the-company-brain-four-builders-one-architecture/) - An architectural analysis of how four
   builders (Andrej Karpathy, Garry Tan, Hannah Stulberg, and Ramp) converge on a shared organizational AI memory
   architecture. Identifies five universal pillars—a structured store, a routing layer, skills as the unit of work,
