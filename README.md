@@ -1436,6 +1436,11 @@ featuring interactive terminal review wizards, visual graphs, and vault curation
   vault implementing the Karpathy LLM Wiki pattern and Zettelkasten methodology. Organizes ~500 atomic, interlinked
   concept notes across 40+ technical domains with raw clipper captures (`_inbox/`), a master catalog (`index.md`), an
   operations log (`log.md`), and Claude Code routines for compilation, synthesis, and vault health linting.
+- [LLM Wiki (BlueSky)](https://llm.lowpower.me/) ([GitHub](https://github.com/359392475-blue-sky/llm-wiki-public)) - A
+  live read-only demo and MIT-licensed source snapshot of an LLM-maintained Markdown knowledge base, populated with
+  fictional sample data. Features an index with depth and heat fields, full-text search, source tracing from wiki pages
+  back to raw meeting notes and documents, a 3D relationship graph, a health dashboard, an operation log, and a
+  proposal-review ingest workflow.
 - [LLM Wiki (Ian Forster)](https://blog.imfsoftware.com/llm-wiki/docs/) - A live, self-compiling implementation of the LLM Wiki pattern focused on mapping the agentic AI landscape, containing synthesized concepts, framework comparisons, cost optimization guides, and multi-agent orchestration analyses.
 - [LLM Wiki (Pratiyush)](https://pratiyush.github.io/llm-wiki/) ([GitHub](https://github.com/Pratiyush/llm-wiki)) - A live demo of a local knowledge base compiled from agent sessions, showcasing heatmaps, comparisons, and tool charts.
 - [LlmWikis.org](https://llmwikis.org/) - A public handbook and interactive toolkit for building and governing LLM Wikis, featuring a step-by-step setup wizard, starter template bundles, schema definitions, and trust-label specifications.
