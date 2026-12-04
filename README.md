@@ -116,6 +116,11 @@ Inspired by a paradigm shift in software development engineering, this architect
   with Google's Open Knowledge Format (OKF), arguing that while models, prompts, and frameworks are ephemeral, an
   agent-maintained Markdown graph (pages as nodes, wikilinks as edges, YAML frontmatter as typed properties) is the
   only persistent asset that compounds over time.
+- [Does AI have memory and can agents dream? (Trishan Panch on Harvard Chan School)](https://hsph.harvard.edu/advanced-learning-academy/news/agentic-memory-can-ai-dream/) - A
+  conceptual primer exploring persistent agentic memory and offline "dreaming" consolidation, analyzing Anthropic's
+  222-page LLM wiki findings across a 350,000-file repository. Contrasts keyword RAG and opaque profile memory with
+  four institutional memory principles—verbatim provenance, epistemic quarantine, hypothesis lineage, and source
+  lifecycle synchronization—alongside clinical and public health applications.
 - [Does Your Knowledge Base Remember Why It Believes Things? Consistency in the Age of LLM Wikis (Bailing Zhang on LinkedIn)](https://www.linkedin.com/pulse/does-your-knowledge-base-remember-why-believes-things-bailing-zhang-5skfc/) - An architectural essay examining knowledge system
   consistency across five dimensions (logical, semantic, temporal, dependency, provenance) split into state and
   support layers. Connects Karpathy's LLM Wiki compilation loops with classical Truth Maintenance Systems (TMS) and
