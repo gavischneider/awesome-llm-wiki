@@ -418,6 +418,11 @@ Inspired by a paradigm shift in software development engineering, this architect
   environments. Details managing context-window saturation past the 100-page threshold using integrated page search,
   establishing Git branch-and-merge review workflows for agent-drafted diffs, splitting human vs. model page ownership,
   and serving verified context to agents via Authoring and Reader MCP servers.
+- [What Is an LLM Wiki? How to Build a Governed, Self-Improving Knowledge Layer for Enterprise AI (Jay Wilder on deepset Blog)](https://www.deepset.ai/blog/llm-wiki) - An
+  enterprise architecture guide detailing how to harden and scale Karpathy's LLM Wiki pattern for production teams,
+  drawing on lessons from deepset's internal Kosmos wiki. Contrasts classic RAG, LLM wikis, knowledge graphs, and
+  agent memory, and outlines deterministic code controls—ingress redaction, citation-checked write gates, Git-backed
+  versioning, and permission-filtered egress—alongside model-routing and eval-driven optimization loops.
 - [What Karpathy's LLM Wiki is Missing (And How to Fix It)](https://dev.to/penfieldlabs/what-karpathys-llm-wiki-is-missing-and-how-to-fix-it-1988) (Penfield Labs) - A deep architectural critique outlining solutions for token scaling limits in file-based context stores, featuring code patterns for semantic deduplication and pre-commit syntax hooks to protect structural integrity.
 
 ### Tutorials and Setup Guides
