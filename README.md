@@ -858,6 +858,12 @@ performance, schema rigor, and retrieval accuracy.*
   Obsidian-ready vaults. Orchestrates local CLI agents (Claude Code, Codex CLI, Grok CLI, Antigravity) without cloud
   keys, featuring an integrated terminal, continuous-scroll reader, and public library sharing.
 - [jp-lorenc1o/Eva-brain](https://github.com/jp-lorenc1o/Eva-brain) ([Website](https://jp-lorenc1o.github.io/Eva-brain/)) - A local-first macOS desktop client and MCP server for building and browsing personal markdown knowledge vaults.
+- [Knovum](https://github.com/madebyzan/knovum) - An open-source, local-first desktop application for macOS and
+  Windows that ingests Markdown, PDF, Office documents, images, audio and video into a workspace called a Space
+  and runs whisper.cpp transcription, PP-OCR document reading, pyannote speaker diarization and Qwen3 embedding
+  inference on-device through a bundled Rust worker. Answers carry a citation id that opens the exact passage in
+  the source file, cached retrieval results are flagged stale when that file changes, and a loopback-only MCP
+  server exposes 11 tools so coding agents can query the library rather than the folder it lives in.
 - [LLM Wiki (Nash Su)](https://github.com/nashsu/llm_wiki) - A cross-platform Tauri desktop application that turns multi-format documents into interlinked markdown vaults, featuring two-step chain-of-thought ingestion, interactive Louvain community graphs, and an async human-in-the-loop review system.
 - [Nodus (Drakonis96)](https://nodusresearch.com/) ([GitHub](https://github.com/Drakonis96/nodus)) - A local-first desktop workspace and knowledge base application for macOS, Windows, and Linux. Organizes research into five specialized vaults (academic research, genealogy, databases, study, and teaching) with local/remote LLM support, interactive knowledge graphs, gap analysis, argument mapping, and Zotero integration.
 - [nohmitaina](https://nohmitaina.com/) - A local-first macOS desktop Markdown editor built to implement Karpathy's LLM Wiki pattern natively alongside Claude Code or Codex, featuring automated background concept extraction, cross-reference mapping, and workspace contradiction linting.
