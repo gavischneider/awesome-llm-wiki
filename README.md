@@ -799,6 +799,11 @@ performance, schema rigor, and retrieval accuracy.*
 *Code-first SDKs, programmatic pipelines, and developer libraries used to orchestrate or validate local context vaults.*
 
 - [agent-swarm.dev](https://www.agent-swarm.dev/) ([GitHub](https://github.com/desplega-ai/agent-swarm)) - An open-source multi-agent execution framework and runtime engine. Coordinates lead and worker agents (Claude Code, Codex) inside isolated Docker containers, capturing tasks from Slack, GitHub, Linear, and Jira while maintaining a shared, compounding persistent memory substrate with hybrid graph-linked recall and human-in-the-loop review gates.
+- [AgentOS](https://github.com/framerslab/agentos) ([Docs](https://docs.agentos.sh/features/soul-files)) - An
+  open-source TypeScript AI agent framework whose `souledAgent()` runtime implements a two-layer Karpathy LLM Wiki
+  memory architecture. Separates shared operator-written Markdown pages (`memory/index.md`, `entities/`, `concepts/`)
+  from scoped per-user memory pages incrementally merged by `WikiCompiler`, exposing `read_memory_page` retrieval,
+  cognitive decay mechanisms, and verifiable `forgetUser()` deletion.
 - [axoviq-ai/synthadoc](https://github.com/axoviq-ai/synthadoc) ([Demo Video](https://www.youtube.com/watch?v=rIGO6zi9XQE)) - A local-first knowledge engine compiling multi-format sources into OKF markdown wikis, with a web UI and MCP server.
 - [codejunkie99/agentic-stack](https://github.com/codejunkie99/agentic-stack) - A framework providing a unified, portable `.agent/` directory structure to standardize local memory, skills, and protocols across multiple environments (such as Claude Code, Cursor, and Windsurf). Features a multi-layered local file storage engine, an automated configuration syncing CLI, and self-improving pattern-clustering workflows that keep knowledge persistent across different development tools.
 - [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) ([Website](https://evermind.ai/)) - A local-first agent memory runtime that compiles conversations and files into Git-versioned Markdown.
