@@ -1494,6 +1494,11 @@ LLM Wiki and agent memory architectures.*
   suite testing 12 agent memory architectures (including Karpathy Wiki, GBrain, Cognee, and Mem0) across 56 working
   sessions. Evaluates direct recall, cross-conversation synthesis, temporal reasoning, conflicting facts, and erasure,
   measuring the accuracy, answer speed, and token cost trade-offs of compiled markdown vaults against vector memory.
+- [AI Agent Memory Benchmark: 7 Tools, 90 Questions, Token Cost (WireCat)](https://wirecat.dev/en/blog/memory-for-agents-round-3) ([GitHub](https://github.com/WireCatLabs/wcatbench)) - An
+  open empirical benchmark and evaluation harness (`wcatbench`) testing 7 memory tools—including Markdown-native Basic
+  Memory, `qmd`, Memory Bank, and OpenViking alongside WireCat, Mem0, and MemPalace—across 9,778 temporal records and
+  90 multi-record questions. Measures answer accuracy, uncached/cached token costs, 15-20% run-to-run variance, and
+  abstention reliability on unanswerable queries.
 - [Building Evidence-Grounded Agent Memory with OpenWiki and Graphs (LangChain Blog)](https://www.langchain.com/blog/building-agent-memory-openwiki-graphs) - An
   empirical benchmark evaluating OpenWiki as a persistent memory layer across a 111-document synthetic corpus.
   Demonstrates that a compiled wiki yields a ~5x accuracy gain over search alone on multi-source reasoning, while
