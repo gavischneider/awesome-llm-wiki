@@ -1147,6 +1147,8 @@ featuring interactive terminal review wizards, visual graphs, and vault curation
 *CLI tools specifically engineered to scan source code, Git history, and AST structures to compile/maintain developer-facing agent docs.*
 
 - [AI Research OS](https://github.com/iusztinpaul/ai-research-os-workshop) - A file-driven multi-agent research framework and compilation engine. It aggregates local notes, codebase snapshots, and web captures into an immutable raw directory, generating a mirrored, highly interconnected LLM Wiki layer composed of flat markdown concept nodes and a unified YAML schema map to optimize downstream context validation.
+- [Archcore](https://github.com/archcore-ai/archcore) ([Website](https://archcore.ai)) - Git-native context
+  engineering CLI and MCP server for AI coding agents. Keep specs, ADRs, rules, plans, and project knowledge in Git.
 - [AutoWiki (Factory)](https://docs.factory.com/automations/wiki/overview) ([News](https://factory.com/news/wiki)) - An
   automated codebase wiki compilation engine for Droid CLI and CI workflows. Analyzes repositories to generate
   structured Markdown wikis (architecture overviews, module breakdowns, conventions), featuring auto-sync to GitHub
