@@ -387,6 +387,11 @@ Inspired by a paradigm shift in software development engineering, this architect
   architectural analysis examining the convergence of flat-file LLM wikis, formal ontologies, and context graphs.
   Explores Vault-LD (Markdown with W3C YAML-LD frontmatter), Google's OKF v0.2 trust signals, bitemporal agent memory
   properties, and syncing Neo4j graphs deterministically from markdown directories.
+- [Notes from building CROW 2.0, a memory for documents and agents (Marco Sassarini on DEV Community)](https://dev.to/marcosassarini/notes-from-building-crow-20-a-memory-for-documents-and-agents-2046) - An
+  engineering retrospective on scaling CROW 2.0 (`llmwiki2`), an open-source LLM Wiki engine and MCP memory layer.
+  Details shifting folder routing, subject matching, and linking from LLMs to a typed classifier (63% token savings),
+  adding an `fdatasync` write-ahead journal for 100 concurrent agents (8 ms writes), tracking `amends` and `replaces`
+  update arcs in frontmatter, and pairing compiled wiki notes with BM25 source-passage retrieval on MultiHop-RAG.
 - [Reimagining Karpathy's LLM Knowledge Base for enterprise teams (Christophe Pasquier on X)](https://x.com/Christophepas/status/2049855798226907502) - An architectural essay examining the requirements for adapting Karpathy's personal LLM knowledge base pattern to enterprise organizations, detailing multi-source automated ingestion, factual verification layers, and self-healing staleness detection.
 - [Scale Karpathy's LLM Wiki with a Lightweight Graph (Zach Blumenfeld on Neo4j Blog)](https://neo4j.com/blog/agentic-ai/scaling-karpathy-llm-wiki-graph/) - An
   architectural deep-dive exploring how to overcome the file-system and context-window scaling bottlenecks of
