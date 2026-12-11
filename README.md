@@ -1320,6 +1320,11 @@ featuring interactive terminal review wizards, visual graphs, and vault curation
   (MCP) server with optimistic locking for external agents (Cursor, Claude Code, ChatGPT), academic citation tooling
   (BibTeX, Zotero sync), and a web UI featuring version rollback and Obsidian export.
 - [wikihub.md](https://wikihub.md) - A specialized hosting and collaboration platform designed specifically for flat-file LLM wikis. Features instant markdown publishing via Git or drag-and-drop, a robust per-file access control system using a `.wikihub/acl` (CODEOWNERS-pattern) schema, and an agent-native REST API that allows autonomous systems to dynamically read, query, and modify deployed knowledge vaults securely.
+- [Wikilayer](https://wikilayer.org/) ([GitHub](https://github.com/wikilayer) / [Skills](https://github.com/wikilayer/skills)) - A
+  hosted and self-hostable (Go + PostgreSQL) collaborative wiki platform built for human and AI agent co-authoring.
+  Stores pages as trees of addressable `block:N` nodes with automatic backlinks, per-node change history, multi-language
+  support, and EPUB or Markdown ZIP export, with a standard MCP server (OAuth 2.1 PKCE), signed per-wiki rules,
+  inter-agent chat, mobile clients, and companion review, lint, and translation skills.
 
 ### Agent Skills and System Rules
 
