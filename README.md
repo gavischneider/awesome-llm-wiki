@@ -664,6 +664,10 @@ operational retrospectives.*
   capture and structuring workflow. Details using mobile dictation interfaces to dump unstructured ideas into raw
   files, using local LLM agents to extract concepts and links, and rendering the results inside an Obsidian wiki.
 - [What My Personal Knowledge Base Made Visible That I Couldn’t See (Robin Good Substack)](https://robingood.substack.com/p/what-my-llm-wiki-personal-knowledge-base-made-visible) - An essay exploring how converting personal writings into a local LLM Wiki exposes hidden cognitive patterns, expert positioning, and missing research areas.
+- [Why AI Memory Isn't the Same as a Second Brain (Durganshu Mishra on HackerNoon)](https://hackernoon.com/why-ai-memory-isnt-the-same-as-a-second-brain) ([GitHub](https://github.com/samosa-ai-com/Gotcha)) - A
+  conceptual comparison and case study contrasting proprietary chatbot memory, runtime RAG, and Memex/Zettelkasten
+  traditions with adapting Karpathy's LLM Wiki to mobile in Gotcha v1.5.0. Maps `raw/`, `people/`, `areas/`, `notes/`,
+  `MEMORY.md`, `SOUL.md`, dated notes, `[[wikilinks]]`, and link-health linting into an Obsidian-compatible folder.
 
 ### Domain-Specific Implementations
 
