@@ -1463,6 +1463,7 @@ featuring interactive terminal review wizards, visual graphs, and vault curation
 *Production-deployed examples and open-source markdown templates demonstrating the LLM Wiki pattern in active human-agent workflows.*
 
 - [Andrej Karpathy Wiki](https://andrej-karpathy.com/) - A live, self-growing encyclopedia mapping Karpathy's public work using a markdown-first, Cognee-backed knowledge vault. It acts as an operational reference blueprint for the LLM Wiki pattern, featuring background query-synthesis workflows that autonomously format, link, and compile source inputs back into flat markdown files.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - A CC BY 4.0 multilingual medical reference vault (1,860+ markdown guides across 15 languages, 28 specialties, and 961 A-Z topics) paired with `/api/graph.json` knowledge graph traversal, `llms.txt`, 5 `SKILL.md` agent skills, and a zero-auth Remote MCP server.
 - [HHRI-AI Research Wiki (MuhammadSaqlainAslam)](https://muhammadsaqlainaslam.github.io/my-llm-wiki/) ([GitHub](https://github.com/MuhammadSaqlainAslam/my-llm-wiki)) - A live
   AI research knowledge base and Obsidian reference vault developed at the Hon Hai Research Institute. Uses an
   autonomous Claude research agent to ingest arXiv papers into structured, math-enabled Markdown notes with YAML
