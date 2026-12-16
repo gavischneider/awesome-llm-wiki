@@ -612,6 +612,11 @@ operational retrospectives.*
   three-layer vault via Claude Code and plain Markdown.
 - [I Gave My AI a Memory. Here’s How I Built It (Part 1 of 4) (Brett Washington on Medium)](https://medium.com/@skooliano/i-gave-my-ai-a-memory-heres-how-i-built-it-401a89dbf330) - A senior engineering leader's case study introducing his journey to build a compounding personal knowledge system, detailing why vector search RAG decays for agent context and illustrating the initial setup of an LLM-curated memory vault.
 - [I Rebuilt Karpathy's LLM Wiki. Here's What I Learned (Eugeniu Ghelbur on The AI Operator)](https://theaioperator.io/p/i-rebuilt-karpathys-llm-wiki-heres) - A personal retrospective exploring the construction of the Obsidian Second Brain CLI tool. Details the practical limitations of raw vector RAG for coding agents, outlines lessons learned around prompt routing and context persistence, and offers a blueprint for building folder-native knowledge layers in plain Markdown.
+- [I Run My Second Brain on Four AI CLIs (Eugeniu Ghelbur on The AI Operator)](https://theaioperator.io/p/i-run-my-second-brain-on-four-ai) - A
+  case study on separating a Git-backed Markdown vault from interchangeable agent harnesses in `obsidian-second-brain`.
+  Details compiling one instruction codebase into four CLI targets (Claude Code, Codex, Gemini, and OpenCode) with
+  auto-generated routing tables (40 shared commands across all four CLIs plus four Claude-specific calendar tools),
+  running open or local Ollama models, and evaluating tradeoffs around multi-target maintenance overhead.
 - [I Used Claude Code to Build a Personal Knowledge Base Inspired by Karpathy's LLM Wiki Pattern (Mark Chen on Medium)](https://medium.com/@markchen69/i-used-claude-code-to-build-a-personal-knowledge-base-inspired-by-karpathys-llm-wiki-pattern-6a81a9661d49) - A
   personal implementation case study detailing how to build an LLM Wiki using Claude Code as a knowledge base
   maintainer. Explores setting up three-layer directory boundaries (raw sources, living markdown pages, steering
