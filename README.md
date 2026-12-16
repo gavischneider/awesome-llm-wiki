@@ -593,6 +593,10 @@ operational retrospectives.*
   the critical compound loop of filing answers back into Markdown context, using strict quality review gates between
   drafts and permanent memory to prevent compounding noise, and keeping context sovereign so AI tools remain
   interchangeable.
+- [How I gave Claude Code memory without a vector DB (Eugeniu Ghelbur on The AI Operator)](https://theaioperator.io/p/how-i-gave-claude-code-memory-without) - A
+  case study on replacing vector stores with a bounded `UserPromptSubmit` recall hook over a 1,700+ note Markdown
+  vault (`obsidian-second-brain`). Details a 4-note (~900-character) injection budget, low-confidence abstention,
+  fail-closed JSONL audit logging, and reusing pre-built lexical indexes with freshness and supersession reranking.
 - [HUGE update on obsidian-second-brain: The Architect (Eugeniu Ghelbur on The AI Operator)](https://theaioperator.io/p/huge-update-on-obsidian-second-brain) - A case study detailing Ghelbur's Architect update to the obsidian-second-brain CLI tool. Explains how the system was expanded from compiling personal notes to parsing and documenting codebases inside the Markdown vault, detailing pipeline structures and context alignment.
 - [I am building a private synthetic wiki factory. Here is how and why. (Victor Golovin Blog)](https://www.glvn.me/blog#i-am-building-a-private-synthetic-wiki-factory-here-is-how-and-why) - An
   article detailing a multi-model pipeline compiling technical source materials into a SQLite-managed synthetic wiki.
