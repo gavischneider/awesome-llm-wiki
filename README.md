@@ -1626,6 +1626,10 @@ LLM Wiki and agent memory architectures.*
 *Visual walkthroughs, conceptual code execution guides, and theoretical video essays.*
 
 - [10 Easy Ways to Enhance Your LLM Wiki or Knowledge Base](https://www.youtube.com/watch?v=b6sQIuPSbzE) (Tonbi's AI Garage) - A masterclass tutorial breaking down 10 core enhancements for file-based knowledge stores. Features an architectural breakdown contrasting the embedding mathematics of Vector RAG against the agentic compilation loops of LLM Wikis, alongside live setups for DataView dashboards, native Mermaid flowcharts, and background MCP Vault integration.
+- [AI Agent Brains Just Got INSANE (Tech With Tim)](https://www.youtube.com/watch?v=dZ-Uj4bZBsY) ([GitHub](https://github.com/techwithtim/self-updating-llm-wiki)) - A
+  video walkthrough of building a self-updating Karpathy LLM Wiki in Obsidian with Claude Code and Decodo web skills.
+  Demonstrates a two-file setup (`topic.yaml` and `CLAUDE.md`/`AGENTS.md`) using `sources.json` content hashing,
+  incremental diff updates under `raw/_updates/`, `wiki/index.md` and `wiki/log.md` tracking, and scheduled refreshes.
 - [Andrej Karpathy Just 10x'd Everyone's Claude Code (Nate Herk)](https://www.youtube.com/watch?v=sboNwYmH3AY) - A
   step-by-step video guide walking through the setup of Andrej Karpathy's LLM Wiki pattern using Claude Code and
   Obsidian. Details setting up the vault folder structure, ingesting unstructured sources into interconnected concept
