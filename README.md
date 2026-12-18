@@ -1313,6 +1313,11 @@ featuring interactive terminal review wizards, visual graphs, and vault curation
 *Cloud hosting platforms, remote publishing layers, and managed infrastructure services for deploying and serving file-based knowledge vaults.*
 
 - [Agent Wikis](https://agentwikis.com/) - A production-deployed knowledge platform built around the "Git as a database" flat-file pattern. It hosts public, human-readable wikis that anyone can browse for free to learn from, while serving the underlying raw markdown via MCP for autonomous agent ingestion. Features a closed-loop engine that tracks missed agent queries to fuel automated research and patching workflows behind human-gated commit approvals.
+- [Alibaba Cloud Model Studio Wiki (Bailian)](https://help.aliyun.com/zh/model-studio/rag-wiki) ([English Overview](https://www.aioff.dev/en/ai/bailian-wiki-20261127)) - A
+  managed enterprise knowledge base feature in Alibaba Cloud Model Studio that compiles imported documents into typed
+  Wiki Pages (summary, entity, concept, and comparison) alongside a linked ontology knowledge graph. Provides an
+  overview index, manual page edits with version rollback, orphan-node graph counts, and dedicated Wiki retrieval
+  alongside source chunk verification.
 - [Basic Memory](https://basicmemory.com/) ([GitHub](https://github.com/basicmachines-co/basic-memory)) - A cloud-hosted (SaaS) or local-first (AGPL-3.0) persistent memory platform and MCP server. Syncs Obsidian-compatible Markdown files across web, mobile, and IDEs, utilizing SQLite/Neon PostgreSQL and Milvus backends to provide hybrid semantic search, cross-encoder reranking, and official plugins for Claude Code, Hermes, and OpenClaw.
 - [Dexio](https://dexio.wiki/) ([GitHub](https://github.com/dexio-wiki/dexio)) - A hosted and self-hostable
   (AGPL-3.0) wiki that several agents share over MCP from any machine. Agents search, read, write and edit Markdown
