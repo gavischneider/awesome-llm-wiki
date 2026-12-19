@@ -283,6 +283,12 @@ Inspired by a paradigm shift in software development engineering, this architect
   reference alerts, section-level lookups (88.7% median token cut), human approval gates, `reconcile.py` drift
   audits, and LongMemEval-S/M results (98.8% / 97.8%).
 - [OpenWiki 0.2 brings OKF to codebase documentation (LangChain Blog)](https://www.langchain.com/blog/openwiki-0-2-adds-okf-support) - The official announcement of OpenWiki 0.2, detailing its integration of the Open Knowledge Format (OKF) specification.
+- [Share LLM Memory With Markdown Files In Git (Thiery Michel on Marmelab Blog)](https://marmelab.com/blog/2026/12/10/improving-llm-memory.html) - An
+  engineering report on replacing append-only agent memories and stale ADRs with Git-versioned Open Knowledge Format
+  (OKF) Markdown files reviewed in pull requests. Contrasts instruction files, built-in auto-memory, Cline memory
+  banks, and external memory databases, shares lessons from building the `memnos` Datalog truth-maintenance MCP server,
+  and details why agents editing Markdown directly under `.claude/rules/knowledge.md` with in-place concept updates
+  and `knowledge/log.md` logs outperformed rigid structural conflict rules.
 - [Superwiki: An LLM Wiki and Task Tracker for Claude Code, Codex, and Copilot CLI (Mehmet Şerefoğlu on Medium)](https://mehmetserefoglu.medium.com/superwiki-an-llm-wiki-and-task-tracker-for-claude-code-codex-and-copilot-cli-967d2681ad98) ([GitHub](https://github.com/mhmtsrfglu/superwiki)) - An
   architectural article detailing Superwiki, an open-source agent skill suite transforming a repository's `docs/` folder
   into an agent-maintained Markdown wiki and task tracker. Outlines directory structures (`index.md`, `log.md`, `raw/`,
