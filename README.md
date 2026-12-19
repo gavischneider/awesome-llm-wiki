@@ -1591,6 +1591,11 @@ LLM Wiki and agent memory architectures.*
   LLM wiki as a "Living Constraint Oracle" (LCO) to govern safe offline reinforcement learning policies. Demonstrates
   how converting narrative clinical guidelines into weighted constraints allows IQL policies to dynamically update
   and prevent hazardous clinical behavior (e.g., insulin over-administration) without retraining.
+- [LLM-Compiled Wiki versus RAG for Classroom Question Answering](https://arxiv.org/abs/2612.02851) - A controlled
+  empirical study by Brian Wright separating knowledge representation from context volume across an 81-document
+  (235k-token) ML course corpus and 100 single-topic, cross-topic, and unanswerable questions. Evaluates five
+  conditions at matched token budgets, finding wiki navigation leads on cross-topic synthesis (9.96 vs. 9.49) while
+  vector RAG retains an edge on single-topic detail (9.93 vs. 9.73).
 - [LLM-Compiled Wikis for Cross-Institutional Policy Retrieval: A Benchmark on Chinese University Grant Policies](https://faith.futuretechsci.org/index.php/FAITH/article/view/377) - An empirical study introducing the T3a benchmark to evaluate LLM-compiled wikis on tabular, cross-institutional policy comparisons, demonstrating superior data consistency and completeness (the 4C framework) over standard vector RAG.
 - [Managed Memory Is Still Not Governed State: Production Lessons from LLM Wiki v2 (Peter Bell)](https://zenodo.org/records/19545947) - A research paper analyzing production extensions to Andrej Karpathy's LLM Wiki concept (confidence scoring, supersession, hybrid search, audit trails, and collaboration hooks). Argues that while these extensions create a robust managed memory system, they still fall short of a governed, state-bearing research system with explicit authority and validation representation.
 - [MultiUserWiki: Managing Editorial Divergence in Collaborative LLM-Maintained Knowledge Bases (Bailing Zhang in JAIM)](https://www.americaspg.com/journal/28/article/4496) - A
