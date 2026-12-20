@@ -317,6 +317,7 @@ Inspired by a paradigm shift in software development engineering, this architect
   knowledge codebases, Farzapedia, declarative YAML-LD frontmatter, SHACL validation, SPARQL graph queries, and
   recursive learning systems.
 - [LLM Wiki Pattern (Karpathy) (personal-vault on tomelam.com)](https://tomelam.com/compendium/personal-vault/utilities/theory/llm-wiki-pattern.html) - A
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
   public digital garden entry detailing the implementation of Karpathy's LLM Wiki pattern in a personal vault.
   Explores the three-layer layout, operational loops, keeping operational logs outside the published wiki reference
   layer, and contrasting traditional human-written Zettelkasten systems against agent-written, human-governed vaults
