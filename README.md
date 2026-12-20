@@ -755,6 +755,12 @@ performance, schema rigor, and retrieval accuracy.*
   self-hosted patterns (Claude Code, GBrain, Sylph), memory SDKs (mem0, Zep, Letta), vertical setups (Pletor,
   Gorgias Cortex), and dedicated platforms (Carrara, Slite Agent). Evaluates signals, storage shapes, maintenance
   loops, and query interfaces against empirical survey findings from 149 teams.
+- [Exploring the LLM Wiki: Letting a Model Maintain a Knowledge Base of a Technical Blog (William Oliveira)](https://woliveiras.com/posts/exploring-the-llm-wiki/) ([GitHub](https://github.com/woliveiras/llm-wiki-experiment)) - An
+  empirical trial comparing Claude Opus 5.5 vs. Claude Haiku 5.5 on building and querying an LLM Wiki from 6-post and
+  20-post (~79.4K word) corpora in isolated Claude Code sessions, blind-verified with Claude Sonnet 5.5. Measures ingest
+  token growth (2.26M vs. 2.86M tokens), discovery of 94 confirmed post/cross-post problems (8/9 vs. 4/9 cross-post
+  issues), query token savings vs. direct reads (no savings at 6 posts; 29% Opus / 45% Haiku token usage at 20 posts),
+  and lint false positives alongside over-splitting.
 - [Hybrid RAG vs LLM-Wiki: 13-Question A/B Evaluation (Kevin Wu)](https://osisdie.github.io/blog/2026/hybrid-vs-llm-wiki-eval/) - An
   empirical comparative audit benchmarking Karpathy's LLM Wiki against Hybrid RAG (BM25 + dense + RRF) across a
   60-document knowledge base. Highlights scorecard metrics (13/13 vs. 12/13 accuracy, 9.3× token overhead, 2.5× p50
