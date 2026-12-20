@@ -1453,6 +1453,12 @@ featuring interactive terminal review wizards, visual graphs, and vault curation
 
 *Forkable workspace repositories, directory boilerplates, and prompt templates designed to initialize and scaffold a pre-configured personal LLM Wiki environment.*
 
+- [benchbook (Ulef1005)](https://ulef1005.github.io/benchbook/) ([GitHub](https://github.com/Ulef1005/benchbook)) - An
+  open-source personal Markdown wiki template and written agent contract implementing Karpathy's LLM Wiki pattern in
+  Git. Captures rejected options and reasoning across `source`, `entity`, `reference`, and `project` page types with
+  per-domain indexes, a 36-term controlled-vocabulary relation graph (`relations.py`), six workflow skills
+  (`/wiki-ingest`, `/wiki-project-start`, `/wiki-lint`, etc.), and dependency-free Python/shell pre-commit validation
+  scripts (`lint.py`, `check.sh`).
 - [cerebro (andresbuonaiuto)](https://github.com/andresbuonaiuto/cerebro) - An open-source workspace template and installable kit implementing Andrej Karpathy's LLM Wiki pattern. Provides a structured directory layout, a markdown conversion wrapper for books and PDFs, a detailed configuration blueprint (`BLUEPRINT.md`), and pre-configured agent instructions (`AGENTS.md`) for Cursor and Claude Code.
 - [copilot-llm-wiki (SriSatyaLokesh)](https://github.com/SriSatyaLokesh/copilot-llm-wiki) ([Website](https://srisatyalokesh.is-a.dev/copilot-llm-wiki/)) - A forkable template and prompt suite configuring GitHub Copilot Chat in VS Code to build and maintain Karpathy-style markdown wikis. Utilizes dedicated VS Code prompt files (.github/prompts/) and repository instructions to orchestrate batch ingestion, progressive concept linking, and automated vault linting.
 - [karpathy-llm-wiki-second-brain (ddenzu)](https://github.com/ddenzu/karpathy-llm-wiki-second-brain) - An Obsidian and
