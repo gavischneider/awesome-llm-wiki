@@ -739,6 +739,11 @@ infrastructure.*
   an agent-legible filesystem, using progressive disclosure to prevent context window saturation, establishing strict
   boundaries between mutable context and append-only historical records, and federating personal workspaces into
   team-level shared memory.
+- [Obsidian Second Brain Manual, 2027 Edition (Wetware Labs)](https://wetwarelabs.io/learn/obsidian/second-brain/2027) - A
+  free 15-chapter manual for running an Obsidian vault as a firm's shared record, read and written by staff and AI
+  agents. Covers vault structure, a generated start page that every agent reads first, marks for verified notes,
+  Claude Code and a second maintenance agent, authorship, MCP search and the link graph, 5-minute Git sync, team PR
+  rulesets, and safeguards for credentials, deletion, and history.
 - [We gave our agent a memory: building an LLM Wiki over sources that never sit still (Taktile Blog)](https://engineering.taktile.com/blog/llm-wiki-agent-memory/) - A case study on transitioning an agent from runtime RAG to an LLM Wiki structure to reduce latency and cost.
 
 ### Comparative Audits and Architecture Trials
