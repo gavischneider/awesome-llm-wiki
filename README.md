@@ -1522,6 +1522,11 @@ featuring interactive terminal review wizards, visual graphs, and vault curation
   and work systems. Maintains 428 entity pages, 548 source summaries, 38 topic syntheses, and 21 comparisons over raw
   archives with modular `schema/` contracts, multi-cadence automation, and automated `wiki-lint.py` integrity checks.
 - [Andrej Karpathy Wiki](https://andrej-karpathy.com/) - A live, self-growing encyclopedia mapping Karpathy's public work using a markdown-first, Cognee-backed knowledge vault. It acts as an operational reference blueprint for the LLM Wiki pattern, featuring background query-synthesis workflows that autonomously format, link, and compile source inputs back into flat markdown files.
+- [Fro Bot Knowledge Wiki](https://fro.bot/.github/) ([Schema](https://fro.bot/.github/schema)) ([GitHub](https://github.com/fro-bot/.github)) - A
+  live production Karpathy-pattern wiki published via Quartz compiling public GitHub repository surveys across `repos/`,
+  `topics/`, `entities/`, and `comparisons/`. Enforces sole-writer `data`-to-`main` promotion gates for public-only
+  invariants (`check-wiki-authority.ts`), a `node_id`-keyed `corrections.yaml` verification sidecar, automated
+  repo-rename wikilink repair, and weekly lint checks.
 - [HHRI-AI Research Wiki (MuhammadSaqlainAslam)](https://muhammadsaqlainaslam.github.io/my-llm-wiki/) ([GitHub](https://github.com/MuhammadSaqlainAslam/my-llm-wiki)) - A live
   AI research knowledge base and Obsidian reference vault developed at the Hon Hai Research Institute. Uses an
   autonomous Claude research agent to ingest arXiv papers into structured, math-enabled Markdown notes with YAML
