@@ -220,6 +220,12 @@ Inspired by a paradigm shift in software development engineering, this architect
   comparative analysis examining five distinct paradigms of agent memory: session memory files, built-in chat app
   memory, memory APIs (Mem0, Zep, Letta), runtime document RAG, and compiled LLM Wikis. Compares who writes, storage
   formats, human readability, and multi-agent sharing to guide architectural selection.
+- [AI agent memory vs search: 2 studies, 11 tools tested (Eugeniu Ghelbur on The AI Operator)](https://theaioperator.io/p/ai-memory-tools-lost-to-search-in) - A
+  comparative analysis of two October 2026 studies ("Memory Tax" and "Do Conversational Agents Need Explicit Memory?")
+  showing how lossy memory rewrites (`Mem0`, `A-Mem`, `OpenViking`) lost to hybrid search plus reranking over raw
+  history in 90 of 99 tests. Explains how keeping immutable `raw/` Markdown sources in `obsidian-second-brain`,
+  down-ranking superseded notes, and measuring local semantic recall (`/obsidian-retrieval-eval`, 0% to 77% top-10
+  recall across 35 queries) avoid fact loss.
 - [Andrej Karpathy Killed RAG. Or Did He? The LLM Wiki Pattern (Mandar Karhade)](https://pub.towardsai.net/andrej-karpathy-killed-rag-or-did-he-the-llm-wiki-pattern-7824d876e790) - An architectural analysis comparing traditional vector RAG pipelines against the compiled, static LLM Wiki pattern.
 - [Best LLM wiki tools and databases for AI agents in 2026 (HydraDB on Medium)](https://medium.com/@hydra_db/llm-wiki-tools-88d2662a0801) - An architectural overview
   and comparative analysis examining trade-offs between Markdown-based LLM wikis and temporal graph database systems.
