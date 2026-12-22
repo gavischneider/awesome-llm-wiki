@@ -607,6 +607,7 @@ operational retrospectives.*
   practical case study detailing a capture pipeline that converts YouTube video streams into structured Markdown
   source evidence. Explores Slack-triggered automation, yt-dlp audio extraction, local speech-to-text transcription,
   and publishing formatted transcripts into an immutable raw/ directory for downstream agent synthesis.
+- [Hermes Workflow: Memory Remembers, Skills Repeat, and a Wiki Learns](https://notesfromtheloop.com/blog/hermes-memory-skills-wiki-learns/) - A first-person case study of a Hermes Agent setup that separates persistent memory, repeatable skills, and an agent-maintained Markdown wiki that compounds what the agent learns across sessions.
 - [How I Built a Second Brain That Builds Itself (Alex Lockey)](https://www.alexlockey.com/writing/knowledge-base-system/) - A personal case study detailing an
   operational autopilot (AFCS) built over Karpathy's LLM knowledge base pattern to run four businesses. Highlights
   the critical compound loop of filing answers back into Markdown context, using strict quality review gates between
