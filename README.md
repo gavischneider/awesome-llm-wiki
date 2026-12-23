@@ -769,6 +769,11 @@ infrastructure.*
   agents. Covers vault structure, a generated start page that every agent reads first, marks for verified notes,
   Claude Code and a second maintenance agent, authorship, MCP search and the link graph, 5-minute Git sync, team PR
   rulesets, and safeguards for credentials, deletion, and history.
+- [The Open Knowledge Format, and why Headknot writes its Notebook in it (Sonu Nigam on Headknot Blog)](https://headknot.com/blog/notebook-open-knowledge-format) - A
+  production architecture guide explaining OKF v0.3 (`superseded_by`, invalidation of prior human reviews on edits,
+  trust tiers) and how Headknot builds its team Notebook as an OKF bundle. Details per-sentence footnote citations
+  to `references/` and connected apps, commit-pinned answers, per-sentence ACL filtering across Drive/GitHub/Jira,
+  and pairing portable Markdown bundles with a typed knowledge graph.
 - [We gave our agent a memory: building an LLM Wiki over sources that never sit still (Taktile Blog)](https://engineering.taktile.com/blog/llm-wiki-agent-memory/) - A case study on transitioning an agent from runtime RAG to an LLM Wiki structure to reduce latency and cost.
 
 ### Comparative Audits and Architecture Trials
