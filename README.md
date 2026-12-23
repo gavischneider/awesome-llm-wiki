@@ -481,6 +481,11 @@ Inspired by a paradigm shift in software development engineering, this architect
   Code and Cursor, and executing automated ingestion, cross-linking synthesis, and continuous vault linting passes.
 - [Building an LLM Wiki, Part 1 (Erik Evenson Blog)](https://www.erikevenson.net/building-an-llm-wiki-part-1.html) - A guide explaining how to implement the basic Karpathy pattern using Obsidian, its Local REST API, and Claude Code.
 - [Building an LLM Wiki, Part 2 (Erik Evenson Blog)](https://www.erikevenson.net/building-an-llm-wiki-part-2.html) - An article detailing schema linting, staleness detection, contradiction handling, and search testing for LLM Wikis.
+- [Building an LLM Wiki, Part 3 (Erik Evenson Blog)](https://www.erikevenson.net/building-an-llm-wiki-part-3.html) - A
+  guide to isolating the wiki agent inside a disposable Linux container while keeping the Obsidian vault on the host
+  behind its Local REST API (`host.docker.internal`) rather than a directory mount. Covers enforcing raw-file
+  immutability in the HTTP client, preventing credential and `rm` blast-radius risks, evaluating the Docker-socket
+  trade-off, and snapshotting container memory back into the vault.
 - [Building an LLM Wiki: From Karpathy's Gist to a Working CLI (Dik Rana)](https://dikrana.dev/blog/building-an-llm-wiki/) - An
   implementation guide detailing how to build a standalone TypeScript CLI (`wiki-cli`) using Bun and the Claude Code
   Agent SDK. Explains how to synthesize knowledge on write over plain Markdown and JSONL logs, hook into agent sessions
