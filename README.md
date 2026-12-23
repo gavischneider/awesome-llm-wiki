@@ -456,6 +456,11 @@ Inspired by a paradigm shift in software development engineering, this architect
 
 *Practical setup walkthroughs, implementation blueprints, and step-by-step guides for constructing personal vaults.*
 
+- [A free starter that makes your Obsidian vault AI ready (Sébastien Dubois)](https://www.dsebastien.net/make-your-obsidian-vault-ai-ready/) ([GitHub](https://github.com/dsebastien/ai-ready-starter)) - A
+  guide introducing the MIT-licensed AI Ready Starter kit for Obsidian using only core Properties, Templates, and
+  Bases. Details generating a plain-Markdown `VAULT.md` rules contract, running ten vault and Karpathy-style wiki
+  skills (`wiki-create`, `wiki-ingest`, `wiki-ask`, `wiki-grow`, `wiki-check`, `wiki-graduate`), tracking
+  confidence/maturity with human-only `reviewed` flags, and separating AI research wikis from human-owned notes.
 - [Andrej Karpathy's LLM Wiki: Create your own knowledge base (Urvil Joshi on Medium)](https://medium.com/@urvvil08/andrej-karpathys-llm-wiki-create-your-own-knowledge-base-8779014accd5) - A step-by-step setup guide for building a personal LLM Wiki, outlining the three-layer vault architecture (raw sources, wiki nodes, and CLAUDE.md guidelines) managed via the Claude Code terminal agent and visualized in Obsidian.
 - [Automate AI Second Brain (LLM Wiki Pattern) With Claude Code and Obsidian](https://medium.com/@tahirbalarabe2/automate-ai-second-brain-llm-wiki-pattern-with-claude-code-and-obsidian-38bc07c9214e) - An advanced guide transitioning the LLM Wiki pattern from interactive commands into an automated background operating system. Details how to orchestrate automated morning briefings and evening debriefs using Anthropic Cloud Routines, steer background agents with structured priority maps, and integrate live external context using Google Calendar and Gmail MCP servers.
 - [Beyond Catastrophic Forgetting: How to Build an LLM Wiki for the Long Game (Part 1 of 3)](https://medium.com/artificial-intel-ligence-playground/beyond-catastrophic-forgetting-how-to-build-an-llm-wiki-for-the-long-game-8cea92f3868c) - A step-by-step guide to building a persistent, compounding markdown wiki using Claude Code and Obsidian on Windows. Outlines schema rules, ingestion pathways, and automated maintenance loops.
