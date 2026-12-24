@@ -1573,6 +1573,10 @@ featuring interactive terminal review wizards, visual graphs, and vault curation
   proposal-review ingest workflow.
 - [LLM Wiki (Ian Forster)](https://blog.imfsoftware.com/llm-wiki/docs/) - A live, self-compiling implementation of the LLM Wiki pattern focused on mapping the agentic AI landscape, containing synthesized concepts, framework comparisons, cost optimization guides, and multi-agent orchestration analyses.
 - [LLM Wiki (Pratiyush)](https://pratiyush.github.io/llm-wiki/) ([GitHub](https://github.com/Pratiyush/llm-wiki)) - A live demo of a local knowledge base compiled from agent sessions, showcasing heatmaps, comparisons, and tool charts.
+- [LLM Wiki (Wikova)](https://wikova.com/wiki/MnRChDWG/index) - A
+  live public LLM Wiki hosted on Wikova mapping the LLM Wiki ecosystem itself across 188 Markdown pages in 11
+  categories (`concepts/`, `methodology/`, `research/`, `organizations/`, `technology/`, `controversies/`, and
+  more), compiled from 1,008 tracked sources with inline footnote citations, graph view, and version history.
 - [LlmWikis.org](https://llmwikis.org/) - A public handbook and interactive toolkit for building and governing LLM Wikis, featuring a step-by-step setup wizard, starter template bundles, schema definitions, and trust-label specifications.
 - [Open Knowledge Format for Crossplane v2 (jkroepke)](https://jkroepke.github.io/okf-crossplane-v2/) ([GitHub](https://github.com/jkroepke/okf-crossplane-v2)) - A structured
   knowledge catalog and reference bundle for the Crossplane v2 ecosystem using Open Knowledge Format v0.2 (OKF).
