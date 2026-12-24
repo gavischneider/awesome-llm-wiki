@@ -521,7 +521,7 @@ Inspired by a paradigm shift in software development engineering, this architect
   and implementation blueprint detailing a disciplined operating contract for LLM Wikis. Outlines deterministic
   intake with source manifests and content hashes, structured page types (`topics/`, `entities/`, `decisions/`,
   `contradictions/`, `candidates/`), diff-producing ingestion passes, and an answer writeback protocol.
-- [How to Build an LLM Wiki From First Principles (Paul Iusztin on Decoding AI)](https://www.decodingai.com/p/build-llm-wiki-first-principles) ([GitHub](https://github.com/decodingai-magazine/llm-wiki-workshop)) - A
+- [How to Build an LLM Wiki From First Principles (Paul Iusztin on Decoding AI)](https://www.decodingai.com/p/build-llm-wiki-first-principles) ([O'Reilly Radar](https://www.oreilly.com/radar/build-an-llm-wiki-from-first-principles/)) ([GitHub](https://github.com/decodingai-magazine/llm-wiki-workshop)) - A
   three-phase implementation blueprint constructing an LLM Wiki as a file-based knowledge graph. Explores 2-source
   recurrence thresholds for entity and concept promotion, Open Knowledge Format (OKF) frontmatter schemas, deterministic
   Python index generation, a 3-step progressive disclosure query ladder, and multi-source ingestion adapters.
