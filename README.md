@@ -288,6 +288,11 @@ Inspired by a paradigm shift in software development engineering, this architect
   pass, and copy drift), defining four `AGENTS.md` rules, a `docs/` contract and decision layout, and zero-dependency
   Python PR checks enforcing amendment and provenance discipline.
 - [LLM Wiki vs RAG for Internal Codebase Memory: Which Approach Should You Use? (MindStudio Blog)](https://www.mindstudio.ai/blog/llm-wiki-vs-rag-internal-codebase-memory) - A comparative guide analyzing the tradeoffs between RAG and flat-file LLM Wikis for codebase memory and agent context routing.
+- [Load less, remember more (Jun Suzuki)](https://blog.junsuzuki.xyz/blog/load-less-remember-more) - An
+  architectural essay on applying Karpathy's LLM Wiki pattern to production codebases at Wisetax via a `CLAUDE.md`
+  knowledge router and session hooks. Contrasts one-shot codebase mapping against incremental "map-as-you-go"
+  fog-of-war curation, highlights how rejected alternatives (constraint trails) get missed, and unifies wiki, skill,
+  and codebase context patterns around spatial progressive disclosure and temporal compounding.
 - [Long-Term Memory for AI Coding Agents: 7 Design Choices (Wallaby)](https://wallabytoken.com/blog/p/long-term-memory-ai-coding-agents) ([GitHub](https://github.com/Dawncoral/wallaby-memory)) - An
   architectural article detailing the seven design choices behind `wallaby-memory`, a repo-native Markdown memory and
   MCP layer (`MEMORY.md`, `NOW.md`, `LOG.md`, `INDEX.md`, `PROPOSALS.md`). Explores dated source-cited facts, stale
