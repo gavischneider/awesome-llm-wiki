@@ -1104,6 +1104,11 @@ that compile multi-domain life data (health, finance, calendar, documents) into 
   implementing Karpathy's LLM Wiki pattern. Features sidebar tree views for entities, concepts, and backlinks, an
   interactive `@wiki` Copilot Chat participant for multi-source synthesis, automated ingestion and linting passes,
   and a standalone `@llmwiki/core` MCP tool server.
+- [LLM Wiki Tools (ulise)](https://github.com/ulise/obsidian-wiki-tools) - An
+  open-source, offline Obsidian plugin for the human review side of Open Knowledge Format (OKF) LLM wikis. Provides
+  a facet-filtered explorer, live file-tree coloring and filtering (`draft`, `stable`, `deprecated`, reviewed, stale),
+  byte-preserving frontmatter review/deprecation actions appended to `log.md`, YAML profile rules, and OKF/wiki
+  hygiene linting with Markdown report export for agents.
 - [llm-knowledge-bases (rvk7895)](https://github.com/rvk7895/llm-knowledge-bases) - An open-source Claude Code plugin and skill suite that compiles raw multi-modal source documents (papers, YouTube transcripts, images, datasets) into an interlinked Obsidian wiki. Features three query depth levels (Quick, Standard, and Deep multi-agent research), artifact export for Marp slides and charts, and automated vault health linters.
 - [Matryca Plumber](https://github.com/MarcoPorcellato/matryca-plumber) - An enterprise-grade, local-first background AI maintenance daemon and native FastMCP server for Logseq graphs. Directly handles direct Markdown AST block mutations with integrated Optimistic Concurrency Control, featuring background dangling link healing, zero-LLM link rot lints, a local cockpit UI, and deep developer optimization for Claude Code.
 - [Nimbalyst Wiki](https://github.com/nimbalyst/nimbalyst-wiki) ([Website](https://nimbalyst.com/wiki/)) - An
