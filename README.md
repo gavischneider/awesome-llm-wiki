@@ -1182,6 +1182,11 @@ Google Open Knowledge Format (OKF) bundles.*
   and Python CLI (lwiki) implementing Karpathy's LLM Wiki pattern under Open Knowledge Format v0.2. Features
   agent skills for automated ingestion cascades and backlink audits, raw source drift tracking, deterministic
   OKF conformance validation, legacy vault migration, and a local web viewer.
+- [llm-wiki (sidleo)](https://github.com/sidleo/llm-wiki) - An
+  open-source, vendor-neutral OKF v0.2 knowledge harness sharing one JavaScript core across ten agent interfaces
+  (Claude Code, Codex, OpenCode, pi, DSH, Trae CLI, MiMo Code, Doubao Work, MCP server, and skill/CLI). Supports
+  14 actions (`wiki_list`, `wiki_search`, `wiki_get` with backlinks, `wiki_validate`, `wiki_lint`, `wiki_sync`),
+  bottom-up `AGENTS.md` write gates, per-directory `APPEND_SYSTEM_PROMPT.md` rules, and conflict-safe Git sync.
 - [mycelium-mind (pkcpkc)](https://github.com/pkcpkc/mycelium-mind) ([Companion Article](https://paul-hackenberger.medium.com/mycelium-mind-loves-open-notebook-10adf1ca7e73)) - An open-source, fully offline,
   schema-driven multi-vault compiler pipeline and wiki engine for Obsidian and MkDocs conforming to the Open Knowledge
   Format (OKF). Features multimodal ingestion (Vision OCR for PDFs, Whisper for audio), batched LLM entity card
