@@ -595,6 +595,10 @@ Inspired by a paradigm shift in software development engineering, this architect
   into an LLM Wiki compilation pipeline. Uses Claude Code agent skills to compile multi-source research into an
   Obsidian-compatible markdown vault (`~/.nimble/memory/`), illustrated with domain vaults across tech ecosystem
   intelligence and healthcare market analysis.
+- [What Is an LLM Wiki? Karpathy's Pattern and How to Build One (Andrii Danylchenko on IVGraph)](https://ivgraph.com/journal/what-is-llm-wiki/) - A
+  seven-step implementation guide with copy-pasteable prompts for building an LLM Wiki using Claude Code, Codex,
+  Obsidian, or Notion MCP. Covers schema interviews, source ingestion, two-commit Git reviews, filing answers back into
+  `wiki/answers/`, read-only weekly lint reports, `qmd` scaling, and prompt-injection guardrails for clipped sources.
 - [What Is Andrej Karpathy's LLM Wiki? How to Build a Personal Knowledge Base With Claude Code (MindStudio Blog)](https://www.mindstudio.ai/blog/andrej-karpathy-llm-wiki-knowledge-base-claude-code) - A beginner-friendly tutorial for setting up a local Obsidian vault and querying it using the Claude Code terminal client.
 - [Your Second Brain Is a Graveyard. Make It Agent Memory. (Decoding AI)](https://www.decodingai.com/p/llm-wiki-agent-memory) - A guide on building an AI Research OS memory layer to compile notes and web sources into a queryable wiki for agents.
 
