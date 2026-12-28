@@ -1702,6 +1702,11 @@ LLM Wiki and agent memory architectures.*
   vector RAG retains an edge on single-topic detail (9.93 vs. 9.73).
 - [LLM-Compiled Wikis for Cross-Institutional Policy Retrieval: A Benchmark on Chinese University Grant Policies](https://faith.futuretechsci.org/index.php/FAITH/article/view/377) - An empirical study introducing the T3a benchmark to evaluate LLM-compiled wikis on tabular, cross-institutional policy comparisons, demonstrating superior data consistency and completeness (the 4C framework) over standard vector RAG.
 - [Managed Memory Is Still Not Governed State: Production Lessons from LLM Wiki v2 (Peter Bell)](https://zenodo.org/records/19545947) - A research paper analyzing production extensions to Andrej Karpathy's LLM Wiki concept (confidence scoring, supersession, hybrid search, audit trails, and collaboration hooks). Argues that while these extensions create a robust managed memory system, they still fall short of a governed, state-bearing research system with explicit authority and validation representation.
+- [Memory as Metabolism: A Design for Companion Knowledge Systems](https://arxiv.org/abs/2604.12034) - A
+  preprint by Stefan Miteski proposing a companion-memory governance profile for single-user LLM wikis built to counter
+  entrenchment and user-coupled drift. Defines normative obligations, conformance invariants, memory gravity,
+  minority-hypothesis retention, and a five-operation lifecycle (`TRIAGE`, `DECAY`, `CONTEXTUALIZE`, `CONSOLIDATE`,
+  `AUDIT`) so accumulating contradictions can overturn centrality-protected interpretations.
 - [MultiUserWiki: Managing Editorial Divergence in Collaborative LLM-Maintained Knowledge Bases (Bailing Zhang in JAIM)](https://www.americaspg.com/journal/28/article/4496) - A
   research paper investigating editorial conflict resolution in multi-user LLM-maintained knowledge bases. Evaluates
   five role-conditioned LLM agents independently updating a 21-page wiki, finding conflicts are strictly editorial
