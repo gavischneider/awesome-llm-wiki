@@ -1038,6 +1038,7 @@ graph platforms.*
 *Multi-tenant knowledge engines, orchestration cockpits, and multi-workspace agent platforms featuring isolated
 environments and access controls.*
 
+- [Alook](https://alook.ai/multiplayer-ai) ([GitHub](https://github.com/alookai/alook)) - Open-source (Apache-2.0) multiplayer team chat and agent collaboration workspace connecting local Claude Code, Codex, OpenCode, and Pi agents into shared team channels with desktop, web, and mobile access and zero model markup.
 - [Jonex](https://jonex.ai/en/) ([GitHub](https://github.com/yuezhiai/jonex)) - An enterprise AI knowledge platform and
   multi-tenant workspace combining multimodal parsing with an ontology-powered, OKF-compliant LLM Wiki engine (Jonex
   Wiki). Compiles unstructured documents and video into structured, interlinked wiki pages with graph ontology
