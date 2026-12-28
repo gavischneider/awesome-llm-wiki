@@ -287,6 +287,11 @@ Inspired by a paradigm shift in software development engineering, this architect
   repositories. Diagnoses four software-team failure modes (truth ownership, shifting code, agents rewriting specs to
   pass, and copy drift), defining four `AGENTS.md` rules, a `docs/` contract and decision layout, and zero-dependency
   Python PR checks enforcing amendment and provenance discipline.
+- [Karpathy's LLM Wiki: Have Your Agents Write One for You and Your Team (Karl Wirth on Nimbalyst)](https://nimbalyst.com/blog/karpathy-llm-wiki-for-teams/) - An
+  architectural article on turning coding agent sessions, plans, and code changes into a maintainer-edited project wiki
+  for individuals and teams. Proposes a three-part inclusion filter for decisions, open questions, and principles,
+  addresses multi-agent team concurrency and cascading link updates, and compares DIY Obsidian vaults with
+  `nimbalyst-local/wiki` Git workflows.
 - [LLM Wiki vs RAG for Internal Codebase Memory: Which Approach Should You Use? (MindStudio Blog)](https://www.mindstudio.ai/blog/llm-wiki-vs-rag-internal-codebase-memory) - A comparative guide analyzing the tradeoffs between RAG and flat-file LLM Wikis for codebase memory and agent context routing.
 - [Load less, remember more (Jun Suzuki)](https://blog.junsuzuki.xyz/blog/load-less-remember-more) - An
   architectural essay on applying Karpathy's LLM Wiki pattern to production codebases at Wisetax via a `CLAUDE.md`
