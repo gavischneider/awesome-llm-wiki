@@ -1656,6 +1656,11 @@ LLM Wiki and agent memory architectures.*
 
 *Peer-reviewed scientific literature, algorithmic formalizations, and empirical benchmark evaluations of compilation-based knowledge loops.*
 
+- [An LLM-native Wiki knowledge graph for HFpEF: structured, traceable clinical question answering in a complex cardiovascular syndrome](https://academic.oup.com/ehjdh/article/7/Supplement_2/ztag188.195/9257513) - A
+  conference abstract in European Heart Journal - Digital Health compiling 150 HFpEF publications (Sep. 2003 - Mar.
+  2026) into an immutable-source LLM Wiki with typed Markdown pages, timeline and contradiction meta-pages, and
+  automated linting. Evaluated by two cardiologists across six clinical and trick-entity queries, scoring 4.3/5 factual
+  correctness, 4.5/5 safety, and 4.2/5 reasoning traceability.
 - [AutoSci: A Memory-Centric Agentic System for the Full Scientific Research Lifecycle](https://arxiv.org/abs/2605.31468) ([GitHub](https://github.com/skyllwt/AutoSci)) - A research paper
   introducing a memory-centric agentic system for the complete scientific research lifecycle. Structures long-term
   knowledge and project artifacts into schema-governed Markdown vaults (SciMem), utilizing DAG-based multi-agent
