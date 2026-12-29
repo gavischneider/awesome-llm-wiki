@@ -687,6 +687,11 @@ operational retrospectives.*
   personal implementation case study detailing how to build an LLM Wiki using Claude Code as a knowledge base
   maintainer. Explores setting up three-layer directory boundaries (raw sources, living markdown pages, steering
   rules), running ingest and linting workflows, and managing compounding personal context over time.
+- [Karpathy Just Described the System I Was Already Building. So I Finished It. (Bronson Elliott on Learning Out Loud)](https://bronsonelliott.substack.com/p/karpathy-just-described-the-system) ([GitHub](https://github.com/bronsonelliott/living-wiki)) - A
+  personal case study detailing how a Claude Code "Brain Dump" workflow evolved into the open-source Living Wiki
+  framework. Walks through three compounding loops (brain-dump ingestion, self-filing `/recall` queries, and automated
+  vault health checks) and evaluates the system against Karpathy's Farzapedia principles (explicit, yours, file over
+  app, and BYOAI).
 - [Karpathy Plugin for Obsidian (Learning Aloud Blog)](https://learningaloud.com/blog/2026/07/08/karpathy-plugin-for-obsidian/) - A personal case study exploring the setup, troubleshooting, and model tradeoffs of running a local Obsidian LLM Wiki.
 - [Karpathy's 'LLM Wiki' with a Single Brain (Tony Demol on Medium)](https://medium.com/@tony.demol/karpathys-llm-wiki-with-a-single-brain-975df9c84be6) - A personal methodology case study reframing the LLM Wiki pattern as a 'single-brain knowledge catalyst' rather than an outsourced second brain. Details a 4-phase workflow (Explore, Learn, Index, Enrich) where human-authored notes maintain cognitive ownership and critical thinking, while the LLM acts as an automated sidecar for indexing, active recall, and quiz generation.
 - [Karpathy's LLM Wiki Works. Here's What Broke When I Ran It at Real Scale. (Michael Tuszynski on The Cloud Codex)](https://www.mpt.solutions/karpathys-llm-wiki-works-heres-what-broke-when-i-ran-it-at-real-scale/) - A
