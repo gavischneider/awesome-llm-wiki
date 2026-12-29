@@ -256,6 +256,10 @@ Inspired by a paradigm shift in software development engineering, this architect
 - [RAG vs. Agent Memory vs. LLM Wiki: A Practical Comparison (visrow Medium)](https://medium.com/@visrow/rag-vs-agent-memory-vs-llm-wiki-a-practical-comparison-41a9a0dc4dec) - A comparative analysis of stateless vector RAG, stateful agent memory, and pre-compiled LLM Wikis.
 - [RAG, LLM Wiki, Agentic Search: Differences, Costs and Use Cases (2026) (Pasquale Pillitteri)](https://pasqualepillitteri.it/en/news/1496/rag-llm-wiki-agentic-search-differences-costs-2026) - A comparative analysis of RAG, LLM Wikis, and agentic search architectures. Details their technical evolution from 2022 to 2026, compares build/operational cost structures ($15k–$200k for enterprise RAG/agents vs. $200–$500 compilation cost for wikis), and maps out specific enterprise use cases.
 - [RAG, LLM Wiki, or Gbrain? How Your Agent Remembers Changes Everything (Yanli Liu on GOPUBBY)](https://ai.gopubby.com/rag-llm-wiki-or-gbrain-how-your-agent-remembers-changes-everything-56829e66725c) - A comparative architecture analysis contrasting traditional runtime RAG, compiled LLM Wikis, and Garry Tan's workflow-centric Gbrain framework to guide the choice of agent-optimized knowledge substrates.
+- [The Hidden Flaw in Karpathy's LLM Wiki (Anand Lahoti on Medium)](https://foundanand.medium.com/the-hidden-flaw-in-karpathys-llm-wiki-e3a86a94b459) - An
+  architectural critique diagnosing "knowledge base poisoning" when write-time wiki summaries become indexed sources.
+  Contrasts write-time compilation against normal RAG retrieval failures and query-time synthesis, recommending
+  immutable originals, span-cited structured extraction, and query-time answer synthesis to prevent silent drift.
 - [What Is an LLM Wiki? The RAG Alternative (Zentor Blog)](https://zentor.ai/blog/what-is-llm-wiki) - An architectural analysis
   contrasting runtime vector retrieval with compile-at-ingest knowledge systems. Analyzes cost and latency trade-offs
   across synthesis versus lookup queries, provides an architectural breakdown of the nashsu/llm_wiki desktop app
