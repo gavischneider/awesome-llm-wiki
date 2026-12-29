@@ -60,6 +60,11 @@ Inspired by a paradigm shift in software development engineering, this architect
 - [Andrej Karpathy's First Post on LLM Knowledge Bases](https://x.com/karpathy/status/2039805659525644595) - The original post by Andrej Karpathy introducing the concept of using LLMs to compile and maintain persistent, file-based knowledge bases over traditional RAG.
 - [Andrej Karpathy's Follow-up Post on the LLM Wiki Idea File](https://x.com/karpathy/status/2040470801506541998) - The follow-up post by Andrej Karpathy publishing the formal LLM Wiki gist and conceptual framework for autonomous knowledge compilation.
 - [Andrej Karpathy's LLM Wiki Gist](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) - The foundational idea file laying out the core pattern, operations, and architecture for compounding AI knowledge bases.
+- [Andrej Karpathy's Post on Farzapedia and LLM Wiki Personalization](https://x.com/karpathy/status/2040572272944324650) - A
+  follow-up post by Andrej Karpathy highlighting Farzapedia as an example of LLM Wiki personalization and outlining four
+  core principles—Explicit (inspectable memory artifacts), Yours (local user ownership), File over app (universal
+  Markdown and image files operable with Unix tools), and BYOAI (model-agnostic access across coding agents or future
+  fine-tuning).
 
 ## GitHub Gists
 
