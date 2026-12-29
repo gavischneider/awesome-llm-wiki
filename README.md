@@ -1561,6 +1561,11 @@ featuring interactive terminal review wizards, visual graphs, and vault curation
   blueprint and build-ready reference for constructing an LLM Wiki with Claude Code and Obsidian. Features a master
   `CLAUDE.md` schema, vault directory specifications, frontmatter contracts, Dataview queries, Obsidian CLI workflows,
   and self-evolving ingest, query, and lint loops.
+- [living-wiki (bronsonelliott)](https://github.com/bronsonelliott/living-wiki) - An
+  open-source Obsidian and Claude Code vault template implementing Karpathy's LLM Wiki pattern around brain dumps,
+  queries, and maintenance loops. Includes a `CLAUDE.md` contract, modular `system/` routing and synthesis rules, five
+  slash commands (`/dump`, `/ingest`, `/recall`, `/today`, `/review`), a TypeScript `health-check.ts` script, and a
+  local Node web UI for Capture and Ask.
 - [LLM Wiki Template (Bashir Aziz)](https://github.com/bashiraziz/llm-wiki-template) - A structured personal knowledge base workspace template for terminal assistants. Scaffolds a three-layer directory (immutable sources, agent-maintained wiki, local session transcripts), pre-configuring layout guidelines and auto-export session hooks for Claude Code (CLAUDE.md), Codex CLI (AGENTS.md), and Aider.
 - [llm-context-base (asakin)](https://github.com/asakin/llm-context-base) - A Git starter template for constructing personal
   LLM wikis. Features a human-in-the-loop "training phase" to align agent writes, a metadata query standard to prevent
