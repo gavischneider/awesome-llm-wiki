@@ -862,6 +862,11 @@ performance, schema rigor, and retrieval accuracy.*
   case study evaluating Karpathy's three-layer LLM Wiki architecture (sources, wiki, schema) against traditional RAG.
   Stress-tests chapter-by-chapter ingestion and contradiction reconciliation on *The Hound of the Baskervilles*,
   utilizing a CLI tool (`wiki_tool.py`) for catalog indexing, metadata validation, and orphan-page linting.
+- [What Is Karpathy's LLM Wiki? A Zettelkasten User's Honest Review (WenHao Yu)](https://yu-wenhao.com/en/blog/karpathy-zettelkasten-comparison/) - A
+  comparative trial running Karpathy's LLM Wiki pattern on 7 sources alongside a six-month Obsidian + LYT/Zettelkasten
+  setup with Claude Code. Maps their matching four-layer skeletons, adopts contradiction detection, cross-page updates,
+  and linting, and critiques topic-aggregated wiki pages versus atomic notes on container boundaries, model collapse,
+  and vibe thinking.
 - [When is the Karpathy Wiki Better than RAG (Learning Aloud Blog)](https://learningaloud.com/blog/2026/07/27/when-is-the-karpathy-wiki-better-than-rag/) - A follow-up case study comparing pre-compiled local wiki query outputs against direct cloud RAG query results.
 - [Why Your AI Agent Needs a Wiki (And Why RAG Isn't Enough) (Eyal)](https://eyal454160.substack.com/p/why-your-ai-agent-needs-a-wiki-and) - An
   empirical case study benchmarking Karpathy's LLM Wiki against raw file RAG across six tournament rounds on a 134-file
