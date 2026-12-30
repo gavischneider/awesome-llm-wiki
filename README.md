@@ -1415,8 +1415,8 @@ featuring interactive terminal review wizards, visual graphs, and vault curation
 - [QMD](https://github.com/tobi/qmd) - A local-first, mini CLI search engine and MCP server for markdown knowledge bases that combines BM25 full-text filtering, vector semantic search, and on-device LLM re-ranking.
 - [recall](https://github.com/fainir/recall) - Reads and writes Claude Code's auto memory, Markdown files with wiki-links, so Codex, Cursor and other agents share the same memories over MCP or from code.
 - [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory) ([PyPI](https://pypi.org/project/sqlite-graph-memory/)) - A local MCP server
-  and Python CLI that indexes an Obsidian or markdown wiki into one SQLite file and serves agent recall as vector
-  search plus a one-hop walk over the wiki's own wikilinks.
+  and Python CLI that indexes an Obsidian or markdown wiki into NumPy and pickle files (SQLite holds only the turn log
+  and telemetry) and serves agent recall as vector search plus a one-hop walk over the wiki's own wikilinks.
 - [SwarmVault](https://github.com/swarmclawai/swarmvault) ([Website](https://www.swarmvault.ai/)) - A local-first RAG knowledge base compiler and MCP server that maps files into an interlinked Markdown wiki and SQLite-backed knowledge graph, featuring automated linting, local graph visualizations, and a compounding "file-back" exploratory architecture.
 - [Synto](https://github.com/kytmanov/synto) - A 100% local, Ollama-native knowledge compiler and memory layer featuring an asymmetrical dual-model compilation pipeline, SHA-256 mutation defense to protect manual human edits, an interactive terminal review TUI (`synto review`), and a native 8-tool MCP server designed to pipe structured vaults into Claude Code and Cursor.
 
