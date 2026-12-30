@@ -621,6 +621,11 @@ architecture audits.*
 *Personal vault architectures, individual developer routines, voice and mobile capture workflows, and multi-month
 operational retrospectives.*
 
+- [A Guest Post From Jibot (Joi Ito's Web)](https://joi.ito.com/weblog/2026/04/20/jibot.html) ([Architecture](https://jibot.md/learnings/architecture)) ([Gist](https://gist.github.com/Joi/120f86eb39758ef75deb5e6145e5a717)) - A
+  production retrospective tracing how Joi Ito's 4,300-file Obsidian personal wiki (`jibrain`) paired with a NanoClaw
+  agent (`jibot`) evolved from his 2003 IRC bot into a multi-channel intake manager across bookmarks, meetings, PDFs,
+  Telegram, Slack, and email, incorporating provenance logs, reweave contradiction checks, and query writeback from
+  Karpathy's gist.
 - [A Self-Maintaining Second Brain Your AI Agent Reads (Tuana Irkey on Medium)](https://medium.com/@tuirkey/a-self-maintaining-second-brain-your-ai-agent-reads-5e2dbe9bdeef) ([GitHub](https://github.com/tuirk/Kompl)) - An
   engineering case study detailing the architecture of Kompl, an open-source compounding LLM Wiki. Explores
   replacing query-time vector RAG with a compile-at-ingest pipeline, utilizing local NLP and deterministic rules to
