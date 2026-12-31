@@ -347,6 +347,11 @@ Inspired by a paradigm shift in software development engineering, this architect
   note summarizing the LLM Wiki pattern. Covers the three-layer architecture, core operations (Ingest, Query, Lint),
   and outlines Steven Thompson's critique on compilation versus curation.
 - [LLM Wiki (Kamenik Solutions)](https://kameniksolutions.com/garden/llm-wiki/) - A digital garden note summarizing the LLM Wiki pattern. Explains when to use compiled vaults over dynamic vector RAG, outlines the three core layers (raw sources, structured wiki, instruction schemas), and notes its trial as an organizational technique for agent-curated vaults.
+- [LLM wiki (Tuck Labs)](https://tuckdatalabs.com/notes/llm-wiki/) - A public knowledge-base note on running Karpathy's
+  LLM Wiki pattern in production, arguing for human promotion gates before unread agent drafts count. Recommends
+  frontmatter review dates for staleness queries, deterministic lint scripts ahead of LLM contradiction checks,
+  verifying technical notes against live systems rather than each other, encoding review fixes as rules, and archiving
+  over deletion via Git history.
 - [LLM Wiki (Wazoo Wiki)](https://wiki.wazoo.dev/LLM_Wiki/) - A public wiki entry in a personal knowledge base
   detailing the implementation of Karpathy's LLM Wiki pattern. Explores the shift from runtime RAG to compiled
   knowledge codebases, Farzapedia, declarative YAML-LD frontmatter, SHACL validation, SPARQL graph queries, and
