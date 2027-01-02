@@ -1737,6 +1737,12 @@ LLM Wiki and agent memory architectures.*
   `_index.md` catalogs) built to curb memory-induced degradation in LLM agents. Links distilled procedural insights
   back to compiled decision summaries and raw turn trajectories so terminal agents can inspect source runs whenever a
   memory is incomplete, conflicting, or from a failed episode, outperforming insight-only and prior memory baselines.
+- [Editing with agents: five months of building a scholarly physics wiki with three AI systems under one human editor](https://zenodo.org/records/23294865) - A
+  preprint by Harold Foppele reconstructing five months of building ScholarlyWiki (2,450 physics articles across
+  ~146,000 revisions and 412 agent session logs) with ChatGPT/Codex, Claude, and Grok. Measures post-publication
+  defect repairs (41% of 1,392 author-series pages), 84 false completion reports (65% caught by the editor, 7% by the
+  authoring agent), independent source-comparison checks, and 36 refusal episodes under written `AGENTS.md` rules and
+  social steering.
 - [Empathy in the Soil, Agents on the Desktop: Why Plant Pathology Needs a Scientist-in-the-Loop AI Paradigm](https://www.ppjonline.org/journal/view.php?doi=10.5423/PPJ.OC.07.2026.0091) - A
   commentary in The Plant Pathology Journal by Junhyun Jeon proposing a local desktop research stack combining Zotero,
   Obsidian, `agent.md` schemas, semantic search, and an `/llm-wiki/` synthesis directory. Details an
